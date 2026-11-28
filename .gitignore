@@ -1,0 +1,9 @@
+.venv/
+data/
+outputs/
+__pycache__/
+.tmp/
+vendor/
+citibike/
+*.zip
+*.parquet
